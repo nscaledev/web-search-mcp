@@ -188,6 +188,7 @@ npm run dev    # Development with hot reload
 npm run build  # Build TypeScript to JavaScript
 npm run lint   # Run ESLint
 npm run format # Run Prettier
+npm test       # Build, then run unit and end-to-end tests (offline, no browsers needed)
 ```
 
 ## MCP Tools

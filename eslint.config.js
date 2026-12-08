@@ -53,6 +53,7 @@ export default [
         Response: 'readonly',
         Request: 'readonly',
         XMLHttpRequest: 'readonly',
+        PermissionStatus: 'readonly',
         // Add more as needed
       },
     },
