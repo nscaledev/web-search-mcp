@@ -12,6 +12,10 @@
     "build": "tsc && echo '✅ TypeScript compilation complete: dist/index.js'",
     "dev": "tsx watch src/index.ts",
     "start": "node ./dist/index.js",
+    "test": "npm run build && npm run test:unit && npm run test:e2e",
+    "test:unit": "node --import tsx --test --test-reporter=spec 'tests/unit/**/*.test.ts'",
+    "test:e2e": "node --import tsx --test --test-reporter=spec 'tests/e2e/**/*.test.ts'",
+    "typecheck": "tsc --noEmit",
     "lint": "eslint \"src/**/*.ts\"",
     "format": "prettier --write ."
   },
